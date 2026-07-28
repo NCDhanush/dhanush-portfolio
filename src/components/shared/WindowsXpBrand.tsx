@@ -43,7 +43,9 @@ export function BrandName({ variant = 'login', mono = false, className }: BrandN
         .join(' ')}
     >
       <span className="xp-brand-main">{profile.brand}</span>
-      <span className="xp-brand-xp">{profile.brandSuffix}</span>
+      <span className="xp-brand-xp" aria-hidden>
+        {profile.brandSuffix}
+      </span>
     </span>
   );
 }
@@ -58,16 +60,13 @@ export function XpBrandBlock({ flagWidth = 110, variant = 'login' }: XpBrandBloc
   return (
     <div className={`xp-brand-block ${variant === 'boot' ? 'xp-brand-block--boot' : ''}`}>
       <WindowsXpFlag width={flagWidth} className="xp-brand-flag" />
-      <BrandName variant={variant} />
+      <img
+        src="/brand-wordmark.svg"
+        alt={`${profile.brand}${profile.brandSuffix}`}
+        className="xp-brand-wordmark"
+        draggable={false}
+      />
       <div className="xp-brand-title">{profile.title}</div>
-    </div>
-  );
-}
-
-export function BootBrandLogo() {
-  return (
-    <div className="boot-brand-wrap">
-      <XpBrandBlock flagWidth={100} variant="boot" />
     </div>
   );
 }

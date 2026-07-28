@@ -1,6 +1,6 @@
 # Dhanush NC — Retro Portfolio
 
-A Windows 95/98 desktop simulation portfolio for a Data Analyst job seeker. Built with React, Vite, and [react95](https://react95.io).
+A Windows 95/98 desktop simulation portfolio. Built with React, Vite, and [react95](https://react95.io).
 
 ## Quick Start
 

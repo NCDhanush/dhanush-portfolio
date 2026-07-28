@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useState, type CSSProperties } from 'react';
 import profile from '../../data/profile.json';
+import { useProximity } from '../../hooks/useProximity';
 import { XpBrandBlock } from '../shared/WindowsXpBrand';
 import { WindowsRestartIcon } from '../shared/WindowsRestartIcon';
 import { TurnOffDialog } from '../shared/TurnOffDialog';
@@ -11,12 +12,13 @@ interface LoginScreenProps {
 
 export function LoginScreen({ onLogin, onRestart }: LoginScreenProps) {
   const [showTurnOff, setShowTurnOff] = useState(false);
-  const [profileHover, setProfileHover] = useState(false);
+  const { ref: profileRef, proximity, magnet } = useProximity<HTMLButtonElement>({ radius: 240 });
 
-  const handleShutDown = () => {
-    sessionStorage.removeItem('dhanush_xp_logged_in');
-    window.location.reload();
-  };
+  const cardStyle = {
+    '--profile-proximity': proximity,
+    '--magnet-x': magnet.x,
+    '--magnet-y': magnet.y,
+  } as CSSProperties;
 
   return (
     <div id="login-screen" className={showTurnOff ? 'login-screen--dimmed' : ''}>
@@ -27,29 +29,29 @@ export function LoginScreen({ onLogin, onRestart }: LoginScreenProps) {
           <div className="login-left">
             <XpBrandBlock flagWidth={110} />
             <p className="login-instruction">
-              To begin, click on {profile.name} to log in
+              To begin, click on <span className="login-instruction-name">{profile.name}</span> to log in
             </p>
           </div>
 
-          <div
-            className="login-right"
-            onMouseEnter={() => setProfileHover(true)}
-            onMouseLeave={() => setProfileHover(false)}
-          >
+          <div className="login-right">
             <button
-              className={`login-user-card ${profileHover ? 'login-user-card--active' : ''}`}
+              ref={profileRef}
+              className={`login-user-card ${proximity > 0.12 ? 'login-user-card--near' : ''}`}
+              style={cardStyle}
               onClick={onLogin}
               aria-label={`Log in as ${profile.name}`}
             >
-              <img
-                src="/avatar.png"
-                alt={profile.name}
-                className="login-avatar-img"
-              />
-              <div>
-                <div className="login-user-name">{profile.name}</div>
-                <div className="login-user-title">{profile.title}</div>
-              </div>
+              <span className="login-user-card__avatar">
+                <img
+                  src="/avatar.png"
+                  alt={profile.name}
+                  className="login-avatar-img"
+                />
+              </span>
+              <span className="login-user-text">
+                <span className="login-user-name">{profile.name}</span>
+                <span className="login-user-title">{profile.title}</span>
+              </span>
             </button>
           </div>
         </div>
@@ -72,7 +74,10 @@ export function LoginScreen({ onLogin, onRestart }: LoginScreenProps) {
           setShowTurnOff(false);
           onRestart();
         }}
-        onShutDown={handleShutDown}
+        onShutDown={() => {
+          setShowTurnOff(false);
+          onRestart();
+        }}
       />
     </div>
   );

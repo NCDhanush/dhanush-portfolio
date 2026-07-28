@@ -10,6 +10,7 @@ import { LoginScreen } from './components/LoginScreen/LoginScreen';
 import { WelcomeScreen } from './components/WelcomeScreen/WelcomeScreen';
 import { WelcomeBalloon } from './components/WelcomeBalloon/WelcomeBalloon';
 import { MobileView } from './components/Mobile/MobileView';
+import { ShutdownScreen } from './components/ShutdownScreen/ShutdownScreen';
 import { TurnOffDialog } from './components/shared/TurnOffDialog';
 import { CrtOverlay } from './components/shared/CrtOverlay';
 import type { AppId } from './types';
@@ -19,9 +20,9 @@ import './styles/xp-theme.css';
 
 const SESSION_KEY = 'dhanush_xp_logged_in';
 
-type AppPhase = 'boot' | 'login' | 'welcome' | 'desktop';
+type AppPhase = 'shutdown' | 'boot' | 'login' | 'welcome' | 'desktop';
 
-function DesktopExperience() {
+function DesktopExperience({ onShutdown }: { onShutdown: () => void }) {
   const {
     windows,
     openWindow,
@@ -74,13 +75,13 @@ function DesktopExperience() {
 
   const handleRestart = useCallback(() => {
     sessionStorage.removeItem(SESSION_KEY);
-    window.location.reload();
-  }, []);
+    onShutdown();
+  }, [onShutdown]);
 
   const handleLogOff = useCallback(() => {
     sessionStorage.removeItem(SESSION_KEY);
-    window.location.reload();
-  }, []);
+    onShutdown();
+  }, [onShutdown]);
 
   const handleQuickStart = useCallback(() => {
     handleOpen('about');
@@ -153,8 +154,16 @@ function AppContent() {
 
   const handleRestart = useCallback(() => {
     sessionStorage.removeItem(SESSION_KEY);
+    setPhase('shutdown');
+  }, []);
+
+  const handleShutdownComplete = useCallback(() => {
     setPhase('boot');
   }, []);
+
+  if (phase === 'shutdown') {
+    return <ShutdownScreen onComplete={handleShutdownComplete} />;
+  }
 
   if (phase === 'boot') {
     return <BootScreen onComplete={handleBootComplete} />;
@@ -172,7 +181,7 @@ function AppContent() {
     return <MobileView />;
   }
 
-  return <DesktopExperience />;
+  return <DesktopExperience onShutdown={() => setPhase('shutdown')} />;
 }
 
 export default function App() {

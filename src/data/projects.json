@@ -1,0 +1,26 @@
+[
+  {
+    "id": "project-1",
+    "title": "Sales Performance Dashboard",
+    "description": "Interactive Tableau dashboard tracking regional sales KPIs, YoY growth, and product-level performance. Built ETL pipeline with SQL to aggregate data from multiple sources.",
+    "tech": ["SQL", "Tableau", "Excel"],
+    "github": "https://github.com/dhanushnc100/sales-dashboard",
+    "demo": "https://public.tableau.com/app/profile/dhanushnc"
+  },
+  {
+    "id": "project-2",
+    "title": "Customer Churn Analysis",
+    "description": "End-to-end analysis identifying key churn drivers using Python and pandas. Applied logistic regression and feature engineering to build a predictive model with actionable retention insights.",
+    "tech": ["Python", "pandas", "SQL", "Tableau"],
+    "github": "https://github.com/dhanushnc100/churn-analysis",
+    "demo": null
+  },
+  {
+    "id": "project-3",
+    "title": "E-Commerce Data Pipeline",
+    "description": "Automated data pipeline ingesting e-commerce transaction logs, cleaning with Python, and loading into a SQL database for reporting. Reduced manual reporting time by 80%.",
+    "tech": ["Python", "SQL", "Excel"],
+    "github": "https://github.com/dhanushnc100/ecommerce-pipeline",
+    "demo": null
+  }
+]

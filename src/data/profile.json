@@ -1,0 +1,28 @@
+{
+  "name": "Dhanush NC",
+  "brand": "Dhanush",
+  "brandSuffix": "xp",
+  "osName": "Dhanushxp",
+  "title": "Information Systems Graduate",
+  "location": "Fairfax, Virginia",
+  "email": "dhanushnc1@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/dhanushnc100/",
+  "github": "https://github.com/dhanushnc100",
+  "bio": "Hi, I'm Dhanush NC — an Information Systems Graduate passionate about turning messy data into clear, actionable insights. I hold an MS in Information Systems (STEM-designated) from George Mason University, where I built a strong foundation in analytics, database design, and business intelligence. Based in Fairfax, Virginia, I specialize in SQL, Python, Tableau, and Excel to help organizations make smarter, data-driven decisions. I'm currently seeking opportunities where I can apply my analytical skills to solve real business problems.",
+  "education": {
+    "school": "George Mason University",
+    "degree": "MS in Information Systems",
+    "designation": "STEM-designated",
+    "location": "Fairfax, Virginia"
+  },
+  "certifications": [
+    {
+      "name": "Google Data Analytics Professional Certificate",
+      "status": "in-progress"
+    },
+    {
+      "name": "Tableau Desktop Specialist",
+      "status": "in-progress"
+    }
+  ]
+}

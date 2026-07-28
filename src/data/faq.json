@@ -1,0 +1,61 @@
+{
+  "greeting": "Hey! I'm Dhanush's virtual assistant. Ask me about his background, skills, projects, or how to get in touch!",
+  "fallback": "I'm not sure about that one yet! Try asking about Dhanush's background, skills, projects, education, certifications, or how to contact him.",
+  "suggestions": [
+    "What does Dhanush do?",
+    "What are his skills?",
+    "Tell me about his projects",
+    "What's his education?",
+    "How can I contact him?"
+  ],
+  "pairs": [
+    {
+      "keywords": ["who", "about", "background", "introduce", "yourself", "who are you", "tell me about"],
+      "answer": "Dhanush NC is an Information Systems Graduate based in Fairfax, Virginia. He holds an MS in Information Systems (STEM-designated) from George Mason University and specializes in turning complex datasets into actionable business insights using SQL, Python, Tableau, and Excel."
+    },
+    {
+      "keywords": ["skill", "skills", "tools", "technologies", "tech stack", "languages", "what can", "expertise"],
+      "answer": "Dhanush's core toolkit includes SQL, Python (pandas, NumPy), Tableau, Excel, and Power BI. He's also experienced with data cleaning, ETL workflows, statistical analysis, and dashboard design. Open the Skills.exe app for the full breakdown!"
+    },
+    {
+      "keywords": ["project", "projects", "portfolio", "work", "built", "created"],
+      "answer": "Dhanush has built several analytics projects including a Sales Performance Dashboard, Customer Churn Analysis, and an E-Commerce Data Pipeline. Each combines SQL/Python analysis with Tableau visualizations. Check the Projects folder on the desktop for details and links!"
+    },
+    {
+      "keywords": ["education", "degree", "university", "college", "school", "gmu", "george mason", "masters", "ms"],
+      "answer": "Dhanush earned his MS in Information Systems from George Mason University — a STEM-designated program in Fairfax, Virginia. The program covered database systems, data analytics, business intelligence, and information systems management."
+    },
+    {
+      "keywords": ["certification", "certifications", "certified", "certificate", "google", "tableau"],
+      "answer": "Dhanush is currently working toward the Google Data Analytics Professional Certificate and the Tableau Desktop Specialist certification. He's always investing in new skills to stay current with industry tools."
+    },
+    {
+      "keywords": ["contact", "email", "reach", "hire", "linkedin", "connect", "get in touch", "message"],
+      "answer": "You can reach Dhanush via the Contact Me app on the desktop, or connect on LinkedIn at linkedin.com/in/dhanushnc100. He's actively seeking opportunities and would love to hear from recruiters and hiring managers!"
+    },
+    {
+      "keywords": ["resume", "cv", "download"],
+      "answer": "You can view and download Dhanush's resume by opening 'My Resume.pdf' on the desktop. It includes his education, skills, projects, and work experience."
+    },
+    {
+      "keywords": ["location", "where", "based", "live", "city"],
+      "answer": "Dhanush is based in Fairfax, Virginia, in the Washington D.C. metro area. He's open to remote, hybrid, and on-site opportunities."
+    },
+    {
+      "keywords": ["job", "looking", "seeking", "open to", "available", "hiring"],
+      "answer": "Yes! Dhanush is actively seeking opportunities in analytics and information systems. He brings strong SQL/Python skills, dashboard experience, and a STEM-designated master's degree. Feel free to reach out through the Contact Me app or LinkedIn!"
+    },
+    {
+      "keywords": ["python", "sql", "tableau", "excel", "pandas"],
+      "answer": "Dhanush uses Python (with pandas & NumPy) for data manipulation and analysis, SQL for querying and ETL, Tableau for interactive dashboards, and Excel for ad-hoc analysis and stakeholder reporting. He's comfortable across the full analytics workflow."
+    },
+    {
+      "keywords": ["hello", "hi", "hey", "sup", "yo"],
+      "answer": "Hey there! 👋 Welcome to Dhanush's portfolio. I'm here to answer questions about his background, skills, and projects. What would you like to know?"
+    },
+    {
+      "keywords": ["thanks", "thank you", "thx", "appreciate"],
+      "answer": "You're welcome! If you'd like to connect with Dhanush directly, open the Contact Me app or find him on LinkedIn. Good luck! 🎉"
+    }
+  ]
+}

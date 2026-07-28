@@ -1,0 +1,32 @@
+{
+  "languagesAndTools": [
+    "SQL",
+    "Python",
+    "pandas",
+    "NumPy",
+    "Tableau",
+    "Excel",
+    "Power BI",
+    "Git",
+    "Jupyter Notebooks"
+  ],
+  "analytics": [
+    "Data Cleaning & Wrangling",
+    "ETL Pipelines",
+    "Statistical Analysis",
+    "Dashboard Design",
+    "A/B Testing",
+    "Data Visualization",
+    "Business Intelligence"
+  ],
+  "certifications": [
+  ],
+  "education": [
+    {
+      "school": "George Mason University",
+      "degree": "MS in Information Systems",
+      "detail": "STEM-designated program",
+      "location": "Fairfax, Virginia"
+    }
+  ]
+}

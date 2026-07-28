@@ -1,0 +1,27 @@
+{
+  "paragraphs": [
+    "Hi, I'm Dhanush NC — an Information Systems Graduate passionate about turning messy data into clear, actionable insights. I love digging into datasets, finding patterns, and presenting findings in ways that help teams make smarter decisions.",
+    "I hold an MS in Information Systems (STEM-designated) from George Mason University in Fairfax, Virginia. The program gave me a strong foundation in analytics, database design, and business intelligence.",
+    "My toolkit includes SQL, Python (pandas & NumPy), Tableau, Excel, and Power BI. I build dashboards, automate ETL workflows, and translate complex analysis into stories stakeholders can act on.",
+    "I'm currently seeking opportunities where I can apply my skills to solve real business problems. Open to remote, hybrid, and on-site roles in the Washington D.C. metro area."
+  ],
+  "socialLinks": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dhanushnc100/", "icon": "linkedin" },
+    { "label": "GitHub", "url": "https://github.com/dhanushnc100", "icon": "github" }
+  ],
+  "sidebarSkills": [
+    { "label": "Data Analytics", "icon": "📊" },
+    { "label": "SQL & Python", "icon": "🐍" },
+    { "label": "Tableau Dashboards", "icon": "📈" },
+    { "label": "Business Intelligence", "icon": "💡" },
+    { "label": "ETL Pipelines", "icon": "🔄" }
+  ],
+  "software": [
+    { "label": "Python", "icon": "🐍" },
+    { "label": "SQL", "icon": "🗄️" },
+    { "label": "Tableau", "icon": "📊" },
+    { "label": "Excel", "icon": "📗" },
+    { "label": "Power BI", "icon": "📉" },
+    { "label": "Git", "icon": "🔀" }
+  ]
+}

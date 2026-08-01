@@ -336,11 +336,11 @@ body.screen-shutdown-active {
 
 .xp-brand-xp {
   color: #ff6600;
-  font-size: 13px;
+  font-size: 18px;
   font-weight: 500;
   line-height: 1;
   margin-left: 2px;
-  margin-top: 0.34em;
+  margin-top: 0.28em;
 }
 
 .xp-brand-name--boot {
@@ -348,8 +348,8 @@ body.screen-shutdown-active {
 }
 
 .xp-brand-name--boot .xp-brand-xp {
-  font-size: 13px;
-  margin-top: 0.34em;
+  font-size: 18px;
+  margin-top: 0.28em;
 }
 
 .xp-brand-name--inline {
@@ -358,8 +358,8 @@ body.screen-shutdown-active {
 }
 
 .xp-brand-name--inline .xp-brand-xp {
-  font-size: 8px;
-  margin-top: 0.28em;
+  font-size: 11px;
+  margin-top: 0.24em;
 }
 
 .xp-brand-name--mono .xp-brand-main,

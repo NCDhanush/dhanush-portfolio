@@ -60,12 +60,7 @@ export function XpBrandBlock({ flagWidth = 110, variant = 'login' }: XpBrandBloc
   return (
     <div className={`xp-brand-block ${variant === 'boot' ? 'xp-brand-block--boot' : ''}`}>
       <WindowsXpFlag width={flagWidth} className="xp-brand-flag" />
-      <img
-        src="/brand-wordmark.svg"
-        alt={`${profile.brand}${profile.brandSuffix}`}
-        className="xp-brand-wordmark"
-        draggable={false}
-      />
+      <BrandName variant={variant} />
       <div className="xp-brand-title">{profile.title}</div>
     </div>
   );

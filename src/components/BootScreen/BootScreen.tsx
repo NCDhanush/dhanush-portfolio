@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
-import profile from '../../data/profile.json';
-import { WindowsXpFlag } from '../shared/WindowsXpBrand';
+import { BrandName, WindowsXpFlag } from '../shared/WindowsXpBrand';
 
 interface BootScreenProps {
   onComplete: () => void;
@@ -32,12 +31,7 @@ export function BootScreen({ onComplete }: BootScreenProps) {
       </div>
 
       <div className="boot-bottom-right">
-        <img
-          src="/brand-wordmark.svg"
-          alt={`${profile.brand}${profile.brandSuffix}`}
-          className="boot-wordmark"
-          draggable={false}
-        />
+        <BrandName variant="boot" className="boot-wordmark" />
       </div>
     </div>
   );

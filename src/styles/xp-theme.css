@@ -18,11 +18,8 @@
   align-items: center;
 }
 
-.boot-logo {
-  width: min(336px, 85vw);
-  height: auto;
-  margin: 0 auto 48px;
-  display: block;
+.boot-loading-container .xp-brand-block--boot {
+  margin-bottom: 40px;
 }
 
 .boot-progress-container {
@@ -66,35 +63,6 @@
   font-size: 16px;
   line-height: 1.4;
   font-family: Tahoma, Arial, sans-serif;
-}
-
-.boot-bottom-right {
-  position: absolute;
-  bottom: 50px;
-  right: 100px;
-}
-
-.boot-wordmark {
-  display: block;
-}
-
-.boot-wordmark .xp-brand-main,
-.boot-wordmark .xp-brand-xp {
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
-}
-
-@media (max-width: 768px) {
-  .boot-logo {
-    width: min(268px, 85vw);
-    margin-bottom: 38px;
-  }
-
-  .boot-bottom-right {
-    bottom: 30px;
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
-  }
 }
 
 /* ─── Welcome Screen (post-login, mitchivin-style) ─── */
@@ -414,6 +382,15 @@ body.screen-shutdown-active {
 .xp-brand-block--boot .xp-brand-title {
   font-size: 14px;
   margin-top: 6px;
+}
+
+.xp-brand-block--boot .xp-brand-main,
+.xp-brand-block--boot .xp-brand-title {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+}
+
+.xp-brand-block--boot .xp-brand-flag {
+  margin-bottom: 8px;
 }
 
 .boot-brand-wrap {
